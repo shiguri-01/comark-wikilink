@@ -45,14 +45,14 @@
   },
   "devDependencies": {
     "bumpp": "^11.1.0",
-    "comark": "^0.8.1",
+    "comark": "^0.10.0",
     "markdown-exit": "^1.3.0",
     "typescript": "^7.0.2",
     "vite": "catalog:",
     "vite-plus": "catalog:"
   },
   "peerDependencies": {
-    "comark": "~0.8.1"
+    "comark": "~0.10.0"
   },
   "devEngines": {
     "packageManager": {
