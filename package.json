@@ -45,7 +45,7 @@
   },
   "devDependencies": {
     "bumpp": "^12.3.0",
-    "comark": "^0.10.0",
+    "comark": "^0.11.0",
     "markdown-exit": "^2.1.3",
     "typescript": "^7.0.2",
     "vite": "catalog:",
